@@ -12,18 +12,12 @@ Unlike an ordinary panel that simply displays or edits fields, a functional pane
 
 In short, they behave more like embedded working tools than regular data sections.
 
-There are several functional panels so far:
+There are several functional panels so far, follow the links to learn how to use them:
 
-**Product supply** — helps review information relevant to supplying a product.
-**Customer products** — presents products relevant to the selected customer.
-**Available products** — helps find products according to availability.
-**Product list** — provides a task-focused product selection list.
+* [Product supply](../../introduction/how-to/functional-panels/product-supply.md) — helps review information relevant to supplying a product.
+* [Customer products](../../introduction/how-to/functional-panels/customer-products.md) — presents products relevant to the selected customer.
+* [Available products](../../introduction/how-to/functional-panels/available-products.md) — helps find products according to availability in the selected Store.
+* [Product list](../../introduction/how-to/functional-panels/product-list.md) — provides a task-focused product selection list.
+* [Products by Distribution channel] — helps find and add products from a specified distrubution channel.
 
-For example, while entering a sales document, an Available products panel can help the operator find suitable items without leaving the document, opening a separate navigator, checking availability manually, and then returning.
-
-Learn how to use: 
-
-* [Product supply](../../introduction/how-to/functional-panels/product-supply.md)
-* [Customer products](../../introduction/how-to/functional-panels/customer-products.md)
-* [Available products](../../introduction/how-to/functional-panels/available-products.md)
-* [Product list](../../introduction/how-to/functional-panels/product-list.md)
+For example, while entering a sales document, an Available products panel can help the operator find suitable items without leaving the document, opening a separate navigator, checking availability manually and then returning.
