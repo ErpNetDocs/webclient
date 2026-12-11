@@ -24,9 +24,9 @@ The functional panel lists all active* Products that belong to the selected Dist
 
 Each product is separated in its own area. There is a Quantity box, a measurement unit box. Only the minus "-" and the plus "+" buttons are active.
 
-"+" adds a row and quantity and "-" removes the quantity and deletes the row when it reaches 0qty.
+"+" adds a row and quantity and "-" removes the quantity and deletes the row when it reaches 0 qty.
 
-When a row/qty is added,  the area of that products turns green.
+When a line/qty is added,  the area of that product turns green.
 
 When you change the Distribution channel of the Sales order, the panel will show the relevant products.
 
@@ -39,7 +39,7 @@ When you change the Distribution channel of the Sales order, the panel will show
 3. Increase or decrease the quantity with "+" or "-".
 4. Add another line of different product the same way.
 5. Change the distribution channel if needed - the list of products will change too.
-6. When you are finished Save the document.
+6. When you are finished, Save the document.
 
 ![picture](pictures/action.png)
 
