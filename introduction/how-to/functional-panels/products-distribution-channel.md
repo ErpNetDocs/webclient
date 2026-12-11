@@ -10,18 +10,36 @@ The functional panel lists all active* Products that belong to the selected Dist
 
 1. Open a Sales order document, of any state below Released.
 2. Select a Distribution channel in the designated field (head panel of the document).
-3. Open Forms menu/Functional panels/Products by Distribution channel as a right-side panel
+3. Open _Forms menu/Functional panels/Products by Distribution channel_ as a right-side panel
+
+![picture](pictures/distchannel.png)
+
+## Panel features
 
 > [!NOTE]
-> The panel will show products if the products are active and belong to the selected channel.
-> If the panel is empty, there will be a message "There are no active products for the selected Distribution Channel."
-> If you do not set a Channel, there will be a message "Specify a Distribution Channel in the document to view the products available in that channel."
-> The panel does not contain information about the availability of the products!!!
+> * The panel will show products if the products are active and belong to the selected channel.<br>
+> * If the panel is empty, there will be a message _"There are no active products for the selected Distribution Channel"_.<br>
+> * If you do not set a Channel, there will be a message _"Specify a Distribution Channel in the document to view the products available in that channel"_. <br>
+> * The panel does not contain information about the availability of the products!!!
 
-### Add products to the document
+Each product is separated in its own area. There is a Quantity box, a measurement unit box. Only the minus "-" and the plus "+" buttons are active.
 
-1. **[State whether the document must be new or in edit mode, and note any state restrictions.]**
-2. **[Show the exact action for entering a quantity or adding a product.]**
-3. **[Explain where the result appears and what happens if the product is already on a document line.]**
+"+" adds a row and quantity and "-" removes the quantity and deletes the row when it reaches 0qty.
 
-Paste the relevant part of **#101808**, or share screenshots of the panel open in a document and of a product being added. The most important detail to verify is **which distribution channel controls the list**; that’s what distinguishes this guide from the others.
+When a row/qty is added,  the area of that products turns green.
+
+When you change the Distribution channel of the Sales order, the panel will show the relevant products.
+
+![picture](pictures/panelfeatures.png)
+
+## Add products to the sales order 
+
+1. Start editing the sales order (Edit mode).
+2. In the side panel click "+" next to the desired product - a line with 1Qty will be added in the Lines panel.The area will be coloured in green.
+3. Increase or decrease the quantity with "+" or "-".
+4. Add another line of different product the same way.
+5. Change the distribution channel if needed - the list of products will change too.
+6. When you are finished Save the document.
+
+![picture](pictures/action.png)
+
